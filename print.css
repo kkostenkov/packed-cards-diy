@@ -1,0 +1,49 @@
+:root {
+  --card-width: 63mm;
+  --card-height: 88mm;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 10mm;
+  background: #eeeeee;
+}
+
+#sheet {
+  display: grid;
+  grid-template-columns: repeat(3, var(--card-width));
+  gap: 0;
+  justify-content: start;
+}
+
+.card-slot {
+  width: var(--card-width);
+  height: var(--card-height);
+  break-inside: avoid;
+}
+
+.card {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  outline: 0.2mm solid #000000;
+  outline-offset: -0.1mm;
+  background: #ffffff;
+}
+
+@page {
+  size: A4;
+  margin: 10mm;
+}
+
+@media print {
+  body {
+    background: #ffffff;
+    padding: 0;
+  }
+}
