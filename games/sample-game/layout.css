@@ -1,0 +1,16 @@
+.game-sample-game {
+  position: absolute;
+  inset: 4mm;
+  display: flex;
+  flex-direction: column;
+  font-family: sans-serif;
+}
+.game-sample-game .sample-title {
+  font-weight: bold;
+  font-size: 4mm;
+  margin-bottom: 2mm;
+}
+.game-sample-game .sample-body {
+  font-size: 3mm;
+  flex: 1;
+}
