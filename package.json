@@ -1,0 +1,8 @@
+{
+  "name": "packed-cards-diy",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test lib/"
+  }
+}
