@@ -78,7 +78,7 @@ README.md                                 # updated with conventions + how to pr
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test lib/"
+    "test": "node --test"
   }
 }
 ```
@@ -91,7 +91,7 @@ README.md                                 # updated with conventions + how to pr
 
 - [ ] **Step 3: Verify Node's test runner is usable**
 
-Run: `node --test lib/`
+Run: `node --test`
 Expected: output like `# tests 0` / `# pass 0` / `# fail 0` (no test files yet — this just confirms the command doesn't error).
 
 - [ ] **Step 4: Commit**
@@ -150,7 +150,7 @@ test('parseCSV returns an empty array for empty input', () => {
 
 - [ ] **Step 2: Run tests to verify they fail**
 
-Run: `node --test lib/`
+Run: `node --test`
 Expected: FAIL — `parseCSV is not a function` (or similar import error).
 
 - [ ] **Step 3: Implement `parseCSV`**
@@ -235,7 +235,7 @@ export function parseCSV(text) {
 
 - [ ] **Step 4: Run tests to verify they pass**
 
-Run: `node --test lib/`
+Run: `node --test`
 Expected: PASS — 4 tests passing.
 
 - [ ] **Step 5: Commit**
@@ -292,7 +292,7 @@ test('computeCardPositions throws on a non-integer position', () => {
 
 - [ ] **Step 2: Run tests to verify they fail**
 
-Run: `node --test lib/`
+Run: `node --test`
 Expected: FAIL — `indexRowsByPosition is not a function`.
 
 - [ ] **Step 3: Implement both functions**
@@ -325,7 +325,7 @@ export function computeCardPositions(allGameRows) {
 
 - [ ] **Step 4: Run tests to verify they pass**
 
-Run: `node --test lib/`
+Run: `node --test`
 Expected: PASS — 8 tests passing total.
 
 - [ ] **Step 5: Commit**
@@ -373,7 +373,7 @@ test('renderTemplate leaves text without placeholders untouched', () => {
 
 - [ ] **Step 2: Run tests to verify they fail**
 
-Run: `node --test lib/`
+Run: `node --test`
 Expected: FAIL — `renderTemplate is not a function`.
 
 - [ ] **Step 3: Implement `renderTemplate`**
@@ -390,7 +390,7 @@ export function renderTemplate(template, fields) {
 
 - [ ] **Step 4: Run tests to verify they pass**
 
-Run: `node --test lib/`
+Run: `node --test`
 Expected: PASS — 11 tests passing total.
 
 - [ ] **Step 5: Commit**
@@ -461,7 +461,7 @@ test('composeCardHTML stacks layers from active games in order, skipping games w
 
 - [ ] **Step 2: Run tests to verify they fail**
 
-Run: `node --test lib/`
+Run: `node --test`
 Expected: FAIL — `resolveActiveGames is not a function`.
 
 - [ ] **Step 3: Implement both functions**
@@ -487,7 +487,7 @@ export function composeCardHTML(position, activeGames) {
 
 - [ ] **Step 4: Run tests to verify they pass**
 
-Run: `node --test lib/`
+Run: `node --test`
 Expected: PASS — 14 tests passing total.
 
 - [ ] **Step 5: Commit**
