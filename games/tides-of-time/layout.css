@@ -37,3 +37,15 @@
   vertical-align: -0.6mm;
   transform: rotate(90deg);
 }
+.game-tides-of-time .tot-effect .tot-mana-generic {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #c9c9c9;
+  border: 0.3mm solid #6b6b6b;
+  font-weight: bold;
+  font-size: 3mm;
+  color: #1a1a1a;
+  box-sizing: border-box;
+}
