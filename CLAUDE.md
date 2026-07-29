@@ -4,8 +4,8 @@
 
 Print-and-play template system for a physical card deck (poker/MTG sleeve size,
 63×88mm) that gets reused across multiple existing card games (not invented by this
-project — e.g. Skat, Euchre, Belote-style games). Cards are proxies only: no back
-design, meant to be sleeved opaque or backed by another common card.
+project — e.g. Love Letter, Tides of Time, Hanamikoji). Cards are proxies only: no
+back design, meant to be sleeved opaque or backed by another common card.
 
 The core idea: a single physical card can mean different things in different games.
 Rather than one flat dataset, each game owns its own folder defining its own visual
@@ -22,7 +22,8 @@ with zero other edits; adding a folder adds one.
 - **Per-game folders** (`games/<name>/`) — each game is fully self-contained:
   `config.json` (metadata), `layout.css` (region positioning, scoped `.game-<name>`),
   `template.html` (`{{field}}` placeholder fragment), `data.csv` (one row per card
-  position it annotates, first column always `position`), `images/` (its own art).
+  position it annotates, with a column named `position`; column order doesn't
+  matter), `images/` (its own art).
 - **Manifest** (`games/manifest.json`) — ordered array of active game folder names;
   array order = draw order (later entries render on top). Also the only way the
   browser-only renderer discovers which folders exist, since it can't scan a

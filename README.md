@@ -12,9 +12,12 @@ representation from every card; adding a folder adds it. See
 
 - `games/manifest.json` — ordered list of active game folder names (draw order: later = on top).
 - `games/<name>/` — one folder per game: `config.json`, `layout.css`, `template.html`, `data.csv`,
-  `images/`.
+  plus `images/` if the game needs its own art.
 - `lib/render-logic.js` — pure rendering logic, unit-tested (`npm test`).
 - `print.html` / `print.css` / `print.js` — the print sheet.
+
+`games/base` and `games/sample-game` are placeholder/demo content proving the architecture
+works, not real game data — real game content is separate future work.
 
 ## Conventions
 
@@ -26,6 +29,8 @@ representation from every card; adding a folder adds it. See
   doesn't affect other games' regions.
 - **Games can omit cards.** A game's `data.csv` only needs rows for the positions it actually
   annotates — the deck's full card list is the union of positions across all active games.
+- **Image paths in `template.html` are relative to `print.html`, not to the game folder** —
+  always write them as `games/<name>/images/...`, never a bare `images/...`.
 
 ## Adding or removing a game
 
