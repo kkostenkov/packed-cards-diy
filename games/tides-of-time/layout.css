@@ -1,0 +1,25 @@
+.game-tides-of-time {
+  position: absolute;
+  inset: 0;
+  font-family: sans-serif;
+  color: #0b3d91;
+}
+.game-tides-of-time .tot-title,
+.game-tides-of-time .tot-effect {
+  position: absolute;
+  right: 3mm;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+.game-tides-of-time .tot-title {
+  top: 4mm;
+  height: 30mm;
+  font-weight: bold;
+  font-size: 3mm;
+}
+.game-tides-of-time .tot-effect {
+  top: 36mm;
+  height: 48mm;
+  font-size: 2.4mm;
+  line-height: 1.3;
+}
