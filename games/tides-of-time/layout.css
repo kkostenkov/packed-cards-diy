@@ -34,6 +34,7 @@
 .game-tides-of-time .tot-effect .tot-icon {
   width: 4.4mm;
   height: 4.4mm;
+  flex-shrink: 0;
   vertical-align: -0.6mm;
   transform: rotate(90deg);
 }
@@ -41,6 +42,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  flex-shrink: 0;
   border-radius: 50%;
   background: #c9c9c9;
   border: 0.3mm solid #6b6b6b;
