@@ -26,6 +26,7 @@
   width: 3mm;
   height: 3mm;
   vertical-align: -0.4mm;
+  transform: rotate(90deg);
 }
 .game-tides-of-time .tot-note {
   position: absolute;
