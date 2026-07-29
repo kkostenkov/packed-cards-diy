@@ -10,9 +10,9 @@
 .game-base .base-art {
   position: absolute;
   left: 4mm;
-  top: 38mm;
-  width: 55mm;
-  height: 46mm;
+  bottom: 4mm;
+  width: 45mm;
+  
   object-fit: contain;
-  object-position: left top;
+  object-position: left bottom;
 }
