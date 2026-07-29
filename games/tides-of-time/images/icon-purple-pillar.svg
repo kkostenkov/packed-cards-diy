@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" width="20" height="20">
-  <rect x="7" y="2" width="6" height="16" fill="#6b46c1"/>
-  <rect x="4" y="2" width="12" height="2" fill="#6b46c1"/>
-  <rect x="4" y="16" width="12" height="2" fill="#6b46c1"/>
+  <rect x="2" y="2" width="16" height="16" rx="2" fill="#7a6a99" stroke="#4a3d66" stroke-width="1"/>
+  <circle cx="7" cy="8" r="1.6" fill="#1a1a1a"/>
+  <circle cx="13" cy="8" r="1.6" fill="#1a1a1a"/>
+  <path d="M6 13 Q10 16 14 13" stroke="#1a1a1a" stroke-width="1.3" fill="none"/>
 </svg>
