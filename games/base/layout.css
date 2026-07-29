@@ -7,3 +7,11 @@
   height: 100%;
   display: block;
 }
+.game-base .base-art {
+  position: absolute;
+  left: 28mm;
+  top: 46mm;
+  width: 23mm;
+  height: 38mm;
+  object-fit: contain;
+}

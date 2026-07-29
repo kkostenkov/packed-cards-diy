@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 380" width="230" height="380">
+  <rect x="2" y="2" width="226" height="376" rx="10" fill="#f2f2f2" stroke="#bbbbbb" stroke-width="3"/>
+  <circle cx="70" cy="90" r="22" fill="#dddddd"/>
+  <polygon points="20,320 90,200 140,270 170,220 215,320" fill="#cccccc"/>
+  <text x="115" y="355" font-family="sans-serif" font-size="18" fill="#999999" text-anchor="middle">art tbd</text>
+</svg>
