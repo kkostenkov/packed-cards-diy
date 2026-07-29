@@ -1,9 +1,9 @@
 .game-hanamikoji {
   position: absolute;
   left: 4mm;
-  top: 68mm;
-  width: 24mm;
-  height: 16mm;
+  top: 72mm;
+  width: 45mm;
+  height: 12mm;
   box-sizing: border-box;
   font-family: sans-serif;
   color: #6a1b6a;
@@ -17,11 +17,13 @@
   justify-content: center;
 }
 .game-hanamikoji .hm-label {
-  font-size: 5mm;
+  font-size: 10mm;
   font-weight: bold;
-  line-height: 1.1;
+  line-height: 1;
   text-align: center;
   white-space: pre-line;
+  overflow: visible;
+  width: max-content;
 }
 .game-hanamikoji .hm-points {
   font-size: 2.4mm;
