@@ -63,6 +63,7 @@ export async function renderDeck() {
     activeGames.map((game) => Array.from(game.rowsByPosition.values()))
   );
 
+  const cacheBuster = Date.now();
   const sheet = document.getElementById('sheet');
   for (const position of positions) {
     const cardSlot = document.createElement('div');
@@ -70,6 +71,10 @@ export async function renderDeck() {
     const card = document.createElement('div');
     card.className = 'card';
     card.innerHTML = composeCardHTML(position, activeGames);
+    card.querySelectorAll('img').forEach((img) => {
+      const src = img.getAttribute('src');
+      img.setAttribute('src', `${src}${src.includes('?') ? '&' : '?'}_=${cacheBuster}`);
+    });
     cardSlot.appendChild(card);
     sheet.appendChild(cardSlot);
   }
