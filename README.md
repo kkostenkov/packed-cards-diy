@@ -46,7 +46,16 @@ game content was authored.
 ## Previewing / printing
 
 Browsers block `fetch()` of local files opened via `file://`, so serve the project directory
-over a local static server first:
+over a local static server first.
+
+Easiest: run the launcher, which starts the server and opens your browser to `print.html`
+(Ctrl+C stops the server):
+
+```bash
+./launch.sh
+```
+
+Or manually:
 
 ```bash
 python3 -m http.server 8000
