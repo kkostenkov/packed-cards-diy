@@ -22,6 +22,11 @@
   font-size: 2.4mm;
   line-height: 1.3;
 }
+.game-tides-of-time .tot-effect .tot-icon {
+  width: 3mm;
+  height: 3mm;
+  vertical-align: -0.4mm;
+}
 .game-tides-of-time .tot-note {
   position: absolute;
   bottom: 4mm;
