@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 880" width="630" height="880" font-family="sans-serif">
+  <!-- card outline: 63x88mm at 10px/mm -->
+  <rect x="2" y="2" width="626" height="876" rx="24" ry="24" fill="#ffffff" stroke="#333333" stroke-width="4"/>
+
+  <!-- base: shared art zone (orange) -->
+  <rect x="40" y="250" width="450" height="590" fill="#f3a26b" fill-opacity="0.55" stroke="#a03a1e" stroke-width="3"/>
+  <text x="265" y="275" text-anchor="middle" font-size="22" fill="#a03a1e" font-weight="bold">base — shared art</text>
+
+  <!-- love letter: number + title + effect (green) -->
+  <rect x="40" y="40" width="550" height="340" fill="#9fd88f" fill-opacity="0.55" stroke="#2f6b2f" stroke-width="3"/>
+  <text x="315" y="65" text-anchor="middle" font-size="22" fill="#2f6b2f" font-weight="bold">love-letter — value / title / effect</text>
+
+  <!-- hanamikoji: badge (violet), sits on top of base's art zone -->
+  <rect x="40" y="720" width="450" height="120" fill="#b39ddb" fill-opacity="0.65" stroke="#6a1b6a" stroke-width="3"/>
+  <text x="265" y="785" text-anchor="middle" font-size="20" fill="#6a1b6a" font-weight="bold">hanamikoji</text>
+
+  <!-- tides of time: right-edge vertical column (blue) -->
+  <rect x="510" y="40" width="90" height="800" fill="#aad4f5" fill-opacity="0.65" stroke="#1e5f8c" stroke-width="3"/>
+  <text x="555" y="440" text-anchor="middle" font-size="18" fill="#1e5f8c" font-weight="bold"
+        transform="rotate(90 555 440)">tides-of-time</text>
+
+  <text x="315" y="860" text-anchor="middle" font-size="16" fill="#555555">
+    63×88mm card — zones stack in manifest order, later games draw on top
+  </text>
+</svg>

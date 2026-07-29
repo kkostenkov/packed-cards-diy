@@ -1,19 +1,36 @@
 # packed-cards-diy
 
+<img src="docs/images/print-preview.jpg" alt="Print sheet preview" width="25%">
+
 A single 32-card physical deck (poker/MTG sleeve size, 63×88mm) reused across several
 existing card games, printed at home and slid into sleeves as proxies (no card backs —
 sleeve them opaque, or back them with any other common card).
 
-Right now the deck carries three games at once, layered on the same 32 physical cards:
+## Included games
 
-- **Love Letter (Premium Edition)** — all 32 cards, reskinned with meme images instead of
-  official art, plus each card's real role name/value/effect text.
-- **Hanamikoji** — 7 Geisha + 21 Item cards, a small badge on each card it uses.
-- **Tides of Time** — reskinned with MTG-style mana symbols (5 colors + a colorless generic
-  "gain N" symbol), a narrow rotated-text column on the right edge of each card it uses.
+Three games get their own layer, drawn on the same 32 physical cards at once:
 
-A shared background frame sits behind all three. Exact card counts, role/suit assignments, and
-effect text live in each game's `data.csv` — that's the source of truth, not this file.
+- **Love Letter (Premium Edition)** — 2–8 players. All 32 cards, reskinned with meme images
+  instead of official art, plus each card's real role name/value/effect text.
+- **Hanamikoji** — 2 players. 7 Geisha + 21 Item cards, a small badge on each card it uses.
+- **Tides of Time** — 2 players. Reskinned with MTG-style mana symbols (5 colors + a colorless
+  generic "gain N" symbol), a narrow rotated-text column on the right edge of each card it uses.
+
+The same deck also plays two games that need no extra layer at all — they just reuse whichever
+physical cards are already in the box:
+
+- **Win, Lose, or Banana** — 3 players (hard requirement). Any 3 different cards from this deck
+  work; we recommend Guard, Priest, and King.
+- **Skull (Skull and Roses)** — up to 8 players. Guard cards are the skulls; every other card in
+  the deck is a rose.
+
+A shared background frame sits behind Love Letter/Hanamikoji/Tides of Time. Exact card counts,
+role/suit assignments, and effect text live in each game's `data.csv` — that's the source of
+truth, not this file.
+
+Each card is built from color-coded zones, one per game layer:
+
+<img src="docs/images/card-zones-schematic.svg" alt="Card zone schematic" width="35%">
 
 ## Quick start — just want to print the deck
 
