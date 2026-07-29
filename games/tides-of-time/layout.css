@@ -17,6 +17,12 @@
   right: 3mm;
   top: 16mm;
   bottom: 16mm;
+  width: 9mm;
+  box-sizing: border-box;
+  border: 0.3mm solid #0b3d91;
+  border-radius: 1mm;
+  padding: 1mm 0.5mm;
+  background: rgba(255, 255, 255, 0.85);
   writing-mode: vertical-rl;
   text-orientation: mixed;
   font-size: 2.4mm;
