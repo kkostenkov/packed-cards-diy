@@ -1,16 +1,13 @@
 position,label,points
-1,Two women interacting,5
-2,Woman with tea setup,4
-3,Woman playing instrument (shamisen),3
-4,Woman in blue gown with umbrella,3
-5,Woman in patterned yellow gown,2
-6,Woman holding a fan,2
-7,Woman in purple robe,2
-8,Cherry blossom / floral pattern card,
-9,Cherry blossom / floral pattern card,
-10,Cherry blossom / floral pattern card,
-11,Cherry blossom / floral pattern card,
-12,Cherry blossom / floral pattern card,
+1,Cherry blossom / floral pattern card,
+2,Cherry blossom / floral pattern card,
+3,Cherry blossom / floral pattern card,
+4,Cherry blossom / floral pattern card,
+5,Cherry blossom / floral pattern card,
+9,fan girl,2
+
+11,Hand fan card,
+12,Hand fan card,
 13,Teapot and tea cup card,
 14,Teapot and tea cup card,
 15,Teapot and tea cup card,
@@ -23,7 +20,11 @@ position,label,points
 22,Paper umbrella card,
 23,Scroll/writing card,
 24,Scroll/writing card,
-25,Hand fan card,
-26,Hand fan card,
-27,Flute/pipe card,
-28,Flute/pipe card,
+25,Flute/pipe card,
+26,Flute/pipe card,
+27,Purple girl,2
+28,Yellow girl,2
+29,Blue girl,3
+30,Instrument girl,3
+31,Tea girl,4
+32,Two women,5
