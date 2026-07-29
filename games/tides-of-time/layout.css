@@ -48,4 +48,5 @@
   font-size: 3mm;
   color: #1a1a1a;
   box-sizing: border-box;
+  transform: rotate(-90deg);
 }
