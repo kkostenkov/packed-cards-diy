@@ -16,8 +16,12 @@ representation from every card; adding a folder adds it. See
 - `lib/render-logic.js` — pure rendering logic, unit-tested (`npm test`).
 - `print.html` / `print.css` / `print.js` — the print sheet.
 
-`games/base` and `games/sample-game` are placeholder/demo content proving the architecture
-works, not real game data — real game content is separate future work.
+`games/base` (the shared card frame) is real and active for the full 32-card deck.
+`games/love-letter`, `games/hanamikoji`, and `games/tides-of-time` are the real active game
+layers (32, 28, and 18 of the 32 positions respectively — see each folder's `data.csv`).
+`games/sample-game` is left on disk as a reference example but is not listed in
+`games/manifest.json`, so it doesn't render — it was the original architecture demo before real
+game content was authored.
 
 ## Conventions
 
