@@ -25,11 +25,15 @@
   left: 16mm;
   top: 4mm;
   width: 35mm;
-  height: 9mm;
   font-weight: bold;
   font-size: 3.6mm;
-  display: flex;
-  align-items: center;
+  line-height: 1.25;
+}
+.game-love-letter .ll-mario {
+  font-weight: normal;
+  font-style: italic;
+  font-size: 2.6mm;
+  color: #555555;
 }
 .game-love-letter .ll-effect {
   position: absolute;
