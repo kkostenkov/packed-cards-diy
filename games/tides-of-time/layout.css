@@ -4,22 +4,37 @@
   font-family: sans-serif;
   color: #0b3d91;
 }
-.game-tides-of-time .tot-title,
+.game-tides-of-time .tot-symbol {
+  position: absolute;
+  top: 4mm;
+  right: 3mm;
+  width: 9mm;
+  height: 9mm;
+  transform: rotate(90deg);
+}
 .game-tides-of-time .tot-effect {
   position: absolute;
   right: 3mm;
-  writing-mode: vertical-rl;
+  top: 16mm;
+  bottom: 16mm;
+  writing-mode: vertical-lr;
   text-orientation: mixed;
-}
-.game-tides-of-time .tot-title {
-  top: 4mm;
-  height: 30mm;
-  font-weight: bold;
-  font-size: 3mm;
-}
-.game-tides-of-time .tot-effect {
-  top: 36mm;
-  height: 48mm;
+  transform: rotate(180deg);
   font-size: 2.4mm;
   line-height: 1.3;
+}
+.game-tides-of-time .tot-note {
+  position: absolute;
+  bottom: 4mm;
+  right: 3mm;
+  width: 9mm;
+  height: 9mm;
+  box-sizing: border-box;
+  border: 0.3mm solid #0b3d91;
+  border-radius: 1mm;
+  padding: 0.5mm;
+  font-size: 1.8mm;
+  line-height: 1.1;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.85);
 }
