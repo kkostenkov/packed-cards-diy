@@ -1,0 +1,41 @@
+.game-love-letter {
+  position: absolute;
+  inset: 0;
+  font-family: sans-serif;
+  color: #1a1a1a;
+}
+.game-love-letter .ll-value {
+  position: absolute;
+  left: 4mm;
+  top: 4mm;
+  width: 10mm;
+  height: 9mm;
+  box-sizing: border-box;
+  border: 0.4mm solid #1a1a1a;
+  border-radius: 1.5mm;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 5mm;
+  background: #ffffff;
+}
+.game-love-letter .ll-title {
+  position: absolute;
+  left: 16mm;
+  top: 4mm;
+  width: 35mm;
+  height: 9mm;
+  font-weight: bold;
+  font-size: 3.6mm;
+  display: flex;
+  align-items: center;
+}
+.game-love-letter .ll-effect {
+  position: absolute;
+  left: 4mm;
+  top: 15mm;
+  width: 47mm;
+  font-size: 2.6mm;
+  line-height: 1.3;
+}
