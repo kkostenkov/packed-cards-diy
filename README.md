@@ -1,6 +1,6 @@
 # packed-cards-diy
 
-<img src="docs/images/print-preview.jpg" alt="Print sheet preview" width="25%">
+<img src="docs/images/print-preview.png" alt="Print sheet preview" width="25%">
 
 A single 32-card physical deck (poker/MTG sleeve size, 63×88mm) reused across several
 existing card games, printed at home and slid into sleeves as proxies (no card backs —
@@ -34,16 +34,9 @@ Each card is built from color-coded zones, one per game layer:
 
 ## Quick start — just want to print the deck
 
-```bash
-./launch.sh
-```
-
-Starts a local server and opens `print.html` in your browser (Ctrl+C stops the server when
-you're done). Use the browser's Print dialog (Cmd/Ctrl+P) to print or save as PDF — cards render
-at true 63×88mm with cut-line outlines, laid out on A4/Letter sheets.
-
-(Manual alternative: `python3 -m http.server 8000` then open `http://localhost:8000/print.html`.
-A plain `file://` open won't work — browsers block the `fetch()` calls this needs.)
+Grab the pre-rendered PDF from the
+[latest release](https://github.com/kkostenkov/packed-cards-diy/releases/latest) and print it —
+cards come out at true 63×88mm with cut-line outlines, ready to cut and sleeve. No setup needed.
 
 ## How it works
 
@@ -89,6 +82,21 @@ docs/game-content/          # raw reference notes for the three games' real cont
 - **Add:** create `games/<name>/` (`config.json`, `layout.css`, `template.html`, `data.csv`,
   `images/` if needed), then add `"<name>"` to `games/manifest.json` wherever you want it drawn.
 - **Remove:** delete `games/<name>/`. Nothing else needs to change.
+
+## Advanced — building it yourself
+
+If you've changed a game's data/art and want to render your own sheet instead of using the
+release PDF:
+
+```bash
+./launch.sh
+```
+
+Starts a local server and opens `print.html` in your browser (Ctrl+C stops the server when
+you're done). Use the browser's Print dialog (Cmd/Ctrl+P) to print or save as PDF.
+
+(Manual alternative: `python3 -m http.server 8000` then open `http://localhost:8000/print.html`.
+A plain `file://` open won't work — browsers block the `fetch()` calls this needs.)
 
 ## Development
 
